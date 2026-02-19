@@ -53,3 +53,7 @@ flipMoodNft:
 
 zkdeploy: 
 	@forge create src/OurToken.sol:OurToken --rpc-url http://127.0.0.1:8011 --private-key $(DEFAULT_ZKSYNC_LOCAL_KEY) --legacy --zksync
+
+
+# script for minting the moodNft
+# script for flipping the moodNft

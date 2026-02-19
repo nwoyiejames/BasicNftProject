@@ -4,8 +4,8 @@ import {Script} from "forge-std/Script.sol";
 import {BasicNFTs} from "../src/BasicNFts.sol"; 
 
 
-contract DeployScript is Script { 
-    function setUp() public {} function run() public { 
+contract DeployMoodNftScript is Script { 
+    function run() public { 
         vm.startBroadcast(); 
         BasicNFTs basicNfts = new BasicNFTs(); 
         vm.stopBroadcast();
